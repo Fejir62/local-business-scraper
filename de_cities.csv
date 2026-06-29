@@ -1,0 +1,124 @@
+rank,city,district,population,area_km2
+1,Frankfurt am Main,Kreisfreie Stadt,757636,248.31
+2,Wiesbaden,Kreisfreie Stadt,588434,203.87
+3,Kassel,Kreisfreie Stadt,196799,106.80
+4,Darmstadt,Kreisfreie Stadt,167478,122.07
+5,Offenbach am Main,Kreisfreie Stadt,1032839,44.88
+6,Hanau,Kreisfreie Stadt,98299,76.47
+7,Gießen,Landkreis Gießen,88265,72.61
+8,Marburg,Landkreis Marburg-Biedenkopf,73210,123.91
+9,Fulda,Landkreis Fulda,65698,104.05
+10,Rüsselsheim am Main,Kreis Groß-Gerau,65694,58.29
+11,Bad Homburg vor der Höhe,Hochtaunuskreis,56694,51.14
+12,Wetzlar,Lahn-Dill-Kreis,54673,75.65
+13,Oberursel,Hochtaunuskreis,46710,45.34
+14,Rodgau,Landkreis Offenbach,45170,65.04
+15,Dreieich,Landkreis Offenbach,41807,53.27
+16,Bensheim,Landkreis Bergstraße,41035,57.83
+17,Hofheim am Taunus,Main-Taunus-Kreis,39296,57.43
+18,Maintal,Main-Kinzig-Kreis,39034,32.41
+19,Langen,Landkreis Offenbach,38822,29.12
+20,Neu-Isenburg,Landkreis Offenbach,3107998,24.29
+21,Bad Vilbel,Wetteraukreis,35947,25.68
+22,Limburg an der Lahn,Landkreis Limburg-Weilburg,35872,45.16
+23,Dietzenbach,Landkreis Offenbach,1005454,21.68
+24,Viernheim,Landkreis Bergstraße,34402,48.41
+25,Bad Nauheim,Wetteraukreis,32805,32.54
+26,Lampertheim,Landkreis Bergstraße,32411,72.27
+27,Mörfelden-Walldorf,Kreis Groß-Gerau,31450,44.13
+28,Bad Hersfeld,Landkreis Hersfeld-Rotenburg,30765,73.87
+29,Friedberg,Wetteraukreis,30476,50.18
+30,Taunusstein,Rheingau-Taunus-Kreis,10030159,67.02
+31,Griesheim,Landkreis Darmstadt-Dieburg,29332,21.55
+32,Mühlheim am Main,Landkreis Offenbach,29201,20.67
+33,Rödermark,Landkreis Offenbach,28812,29.99
+34,Hattersheim am Main,Main-Taunus-Kreis,28574,15.80
+35,Kelkheim,Main-Taunus-Kreis,28104,30.73
+36,Heppenheim,Landkreis Bergstraße,27920,52.12
+37,Baunatal,Landkreis Kassel,27879,38.27
+38,Butzbach,Wetteraukreis,27134,106.60
+39,Weiterstadt,Landkreis Darmstadt-Dieburg,26589,34.40
+40,Friedrichsdorf,Hochtaunuskreis,25987,30.13
+41,Idstein,Rheingau-Taunus-Kreis,1000736,79.76
+42,Pfungstadt,Landkreis Darmstadt-Dieburg,25471,42.54
+43,Groß-Gerau,Kreis Groß-Gerau,25440,54.47
+44,Obertshausen,Landkreis Offenbach,25352,13.62
+45,Gelnhausen,Main-Kinzig-Kreis,23439,45.15
+46,Riedstadt,Kreis Groß-Gerau,23196,73.73
+47,Bad Soden am Taunus,Main-Taunus-Kreis,23152,12.50
+48,Dillenburg,Lahn-Dill-Kreis,22907,83.76
+49,Korbach,Landkreis Waldeck-Frankenberg,22871,124.11
+50,Karben,Wetteraukreis,22497,43.94
+51,Eschborn,Main-Taunus-Kreis,22479,12.13
+52,Büdingen,Wetteraukreis,22309,122.88
+53,Stadtallendorf,Landkreis Marburg-Biedenkopf,21599,78.24
+54,Seligenstadt,Landkreis Offenbach,21293,30.85
+55,Flörsheim am Main,Main-Taunus-Kreis,21287,22.99
+56,Groß-Umstadt,Landkreis Darmstadt-Dieburg,21223,86.84
+57,Bruchköbel,Main-Kinzig-Kreis,20440,29.69
+58,Herborn,Lahn-Dill-Kreis,20327,63.76
+59,Nidderau,Main-Kinzig-Kreis,20127,46.73
+60,Heusenstamm,Landkreis Offenbach,19403,19.03
+61,Haiger,Lahn-Dill-Kreis,18903,106.73
+62,Eschwege,Werra-Meißner-Kreis,18702,63.26
+63,Kronberg im Taunus,Hochtaunuskreis,18642,18.58
+64,Hochheim am Main,Main-Taunus-Kreis,18467,19.47
+65,Schwalmstadt,Schwalm-Eder-Kreis,18392,84.79
+66,Bürstadt,Landkreis Bergstraße,17832,34.46
+67,Babenhausen,Landkreis Darmstadt-Dieburg,17817,66.85
+68,Vellmar,Landkreis Kassel,17691,13.97
+69,Frankenberg,Landkreis Waldeck-Frankenberg,17664,124.86
+70,Pohlheim,Landkreis Gießen,17598,38.00
+71,Bad Wildungen,Landkreis Waldeck-Frankenberg,17356,120.10
+72,Nidda,Wetteraukreis,17067,118.33
+73,Hünfeld,Landkreis Fulda,17034,119.75
+74,Eltville am Rhein,Rheingau-Taunus-Kreis,17010,46.77
+75,Künzell,Landkreis Fulda,16867,30.28
+76,Kelsterbach,Kreis Groß-Gerau,16619,15.41
+77,Königstein im Taunus,Hochtaunuskreis,16590,25.05
+78,Reinheim,Landkreis Darmstadt-Dieburg,16429,27.70
+79,Seeheim-Jugenheim,Landkreis Darmstadt-Dieburg,16409,28.00
+80,Ginsheim-Gustavsburg,Kreis Groß-Gerau,16406,13.94
+81,Kirchhain,Landkreis Marburg-Biedenkopf,16287,90.95
+82,Petersberg,Landkreis Fulda,16068,35.51
+83,Erlensee,Main-Kinzig-Kreis,15992,18.58
+84,Bad Arolsen,Landkreis Waldeck-Frankenberg,15963,126.47
+85,Dieburg,Landkreis Darmstadt-Dieburg,15760,23.08
+86,Schlüchtern,Main-Kinzig-Kreis,15659,113.30
+87,Usingen,Hochtaunuskreis,15644,55.81
+88,Schwalbach am Taunus,Main-Taunus-Kreis,15467,6.47
+89,Alsfeld,Vogelsbergkreis,15333,129.69
+90,Raunheim,Kreis Groß-Gerau,15325,12.60
+91,Michelstadt,Odenwaldkreis,15296,86.97
+92,Ober-Ramstadt,Landkreis Darmstadt-Dieburg,15124,41.88
+93,Witzenhausen,Werra-Meißner-Kreis,15108,126.78
+94,Münster,Landkreis Darmstadt-Dieburg,14780,20.78
+95,Büttelborn,Kreis Groß-Gerau,14656,30.01
+96,Groß-Zimmern,Landkreis Darmstadt-Dieburg,14603,21.26
+97,Homberg,Schwalm-Eder-Kreis,14592,100.11
+98,Fritzlar,Schwalm-Eder-Kreis,14512,88.81
+99,Hainburg,Landkreis Offenbach,14507,15.94
+100,Gründau,Main-Kinzig-Kreis,14498,67.60
+101,Berlin,Kreisfreie Stadt,3645000,891.85
+102,Hamburg,Kreisfreie Stadt,1841000,755.22
+103,München,Kreisfreie Stadt,1472000,310.70
+104,Köln,Kreisfreie Stadt,1086000,405.02
+105,Stuttgart,Kreisfreie Stadt,635000,207.35
+106,Düsseldorf,Kreisfreie Stadt,619000,217.41
+107,Dortmund,Kreisfreie Stadt,587000,280.71
+108,Essen,Kreisfreie Stadt,583000,210.32
+109,Leipzig,Kreisfreie Stadt,588000,297.36
+110,Bremen,Kreisfreie Stadt,569000,325.42
+111,Dresden,Kreisfreie Stadt,555000,328.31
+112,Hannover,Kreisfreie Stadt,532000,204.14
+113,Nürnberg,Kreisfreie Stadt,518000,186.38
+114,Duisburg,Kreisfreie Stadt,498000,232.80
+115,Bochum,Kreisfreie Stadt,364000,145.66
+116,Wuppertal,Kreisfreie Stadt,354000,168.39
+117,Bielefeld,Kreisfreie Stadt,334000,257.92
+118,Bonn,Kreisfreie Stadt,327000,141.22
+119,Münster,Kreisfreie Stadt,314000,302.96
+120,Karlsruhe,Kreisfreie Stadt,313000,173.46
+121,Bad Camberg,Rheingau-Taunus-Kreis,1000736,79.76
+122,Wörsdorf,Rheingau-Taunus-Kreis,1000736,79.76
+123,Niedernhausen,Rheingau-Taunus-Kreis,1000736,79.76

@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+env.txt
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# System
+.DS_Store
+
+# Tooling
+.claude/
+
+# Outputs
+analyzed_debug.json
+exported_results.json
+final-data.db

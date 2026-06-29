@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  harvester:
+    build: .
+    container_name: harvester
+    command: python harvester.py
+    restart: unless-stopped
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  analyzer:
+    build: .
+    # container_name: analyzer # Commented out to allow scaling
+    command: python analyzer.py
+    restart: unless-stopped
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
